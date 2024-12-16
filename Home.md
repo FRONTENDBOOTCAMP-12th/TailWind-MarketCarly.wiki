@@ -1,5 +1,12 @@
 바닐라 프로젝트 3조 - 마켓칼리
 
+- [메인 페이지](https://carly-tailwind.netlify.app/)
+- [로그인 페이지](https://carly-tailwind.netlify.app/src/pages/login/index.html)
+- [회원가입 페이지](https://carly-tailwind.netlify.app/src/pages/register/index.html)
+- [상품 상세 페이지](https://carly-tailwind.netlify.app/src/pages/product-detail/index.html)
+- [상품 리스트](https://carly-tailwind.netlify.app/src/pages/product-list/index.html)
+- [장바구니](https://carly-tailwind.netlify.app/src/pages/cart/index.html)
+
 ## 구성원
 - 권태일
 - 김나은
