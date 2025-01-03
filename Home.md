@@ -40,7 +40,7 @@
 | 메인 페이지 | [바로가기](https://carly-tailwind.netlify.app/) |
 | 로그인 페이지 | [바로가기](https://carly-tailwind.netlify.app/src/pages/login/index.html) |
 | 회원가입 페이지 | [바로가기](https://carly-tailwind.netlify.app/src/pages/register/index.html) |
-| 상품 상세 페이지 | [바로가기](https://carly-tailwind.netlify.app/src/pages/product-detail/index.html) |
+| 상품 상세 페이지 | [바로가기](https://carly-tailwind.netlify.app/src/pages/productdetail/?id=8a905a92w27jo66) |
 | 상품 리스트 | [바로가기](https://carly-tailwind.netlify.app/src/pages/product-list/index.html) |
 | 장바구니 | [바로가기](https://carly-tailwind.netlify.app/src/pages/cart/index.html) |
 
