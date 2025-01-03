@@ -24,10 +24,10 @@
 
 | 월   | 화   | 수   | 목   | 금   | 토   | 일   |
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-|[9](https://example.com/scrum/2024-12-09) | [10](https://example.com/scrum/2024-12-10) | [11](https://example.com/scrum/2024-12-11) | [12](https://example.com/scrum/2024-12-12) |
-| [13](https://example.com/scrum/2024-12-13) | [14](https://example.com/scrum/2024-12-14) | [15](https://example.com/scrum/2024-12-15) | [16](https://example.com/scrum/2024-12-16) | [17](https://example.com/scrum/2024-12-17) | [18](https://example.com/scrum/2024-12-18) | [19](https://example.com/scrum/2024-12-19) |
-| [20](https://example.com/scrum/2024-12-20) | [21](https://example.com/scrum/2024-12-21) | [22](https://example.com/scrum/2024-12-22) | [23](https://example.com/scrum/2024-12-23) | [24](https://example.com/scrum/2024-12-24) | [25](https://example.com/scrum/2024-12-25) | [26](https://example.com/scrum/2024-12-26) |
-| [27](https://example.com/scrum/2024-12-27) | [28](https://example.com/scrum/2024-12-28) | [29](https://example.com/scrum/2024-12-29) | [30](https://example.com/scrum/2024-12-30) | [31](https://example.com/scrum/2024-12-31) | [1](https://example.com/scrum/2025-01-01) | [2](https://example.com/scrum/2025-01-02) | [3](https://example.com/scrum/2025-01-03) |      |
+|[12/9](https://example.com/scrum/2024-12-09) | [12/10](https://example.com/scrum/2024-12-10) | [12/11](https://example.com/scrum/2024-12-13) |  [12/12](https://example.com/scrum/2024-12-13) |
+| [12/13](https://example.com/scrum/2024-12-13) | [12/14] | [12/15] | [12/16](https://example.com/scrum/2024-12-16) | [12/17](https://example.com/scrum/2024-12-17) | [12/18](https://example.com/scrum/2024-12-18) | [12/19](https://example.com/scrum/2024-12-19) |
+| [12/20](https://example.com/scrum/2024-12-20) | [12/21] | [12/22] | [12/23](https://example.com/scrum/2024-12-23) | [24](https://example.com/scrum/2024-12-24) | [25](https://example.com/scrum/2024-12-25) | [26](https://example.com/scrum/2024-12-26) |
+| [27](https://example.com/scrum/2024-12-27) | [28] | [29] | [30](https://example.com/scrum/2024-12-30) | [31](https://example.com/scrum/2024-12-31) | [1](https://example.com/scrum/2025-01-01) | [2](https://example.com/scrum/2025-01-02) | [3](https://example.com/scrum/2025-01-03) |      |
 
 
 
