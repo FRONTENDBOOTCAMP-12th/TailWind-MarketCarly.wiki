@@ -13,7 +13,7 @@
 | 역할 | 권태일 | 김나은 | 김지명 | 노종국 | 이영범 |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | 사진 | <img src="https://github.com/workerKwon.png" width="80"/> | <img src="https://github.com/betteree.png" width="80"/> | <img src="https://github.com/jimyeong21.png" width="80"/> | <img src="https://github.com/Littlestar0508.png" width="80"/> | <img src="https://github.com/lyb9030.png" width="80"/> |
-| GitHub | [링크](https://github.com/workerKwon) | [링크](https://github.com/betteree) | [링크](https://github.com/jimyeong21) | [링크](https://github.com/Littlestar0508) | [링크](https://github.com/lyb9030) |
+| GitHub | [workerKwon](https://github.com/workerKwon) | [betteree](https://github.com/betteree) | [jimyeong21](https://github.com/jimyeong21) | [Littlestar0508](https://github.com/Littlestar0508) | [lyb9030](https://github.com/lyb9030) |
 
 
 ## 📆 프로젝트 기간
