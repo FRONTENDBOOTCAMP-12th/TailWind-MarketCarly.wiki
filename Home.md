@@ -1,11 +1,8 @@
-바닐라 프로젝트 3조 - 마켓칼리
+### 바닐라 프로젝트 3조의 NatureKart🌿
 
-- [메인 페이지](https://carly-tailwind.netlify.app/)
-- [로그인 페이지](https://carly-tailwind.netlify.app/src/pages/login/index.html)
-- [회원가입 페이지](https://carly-tailwind.netlify.app/src/pages/register/index.html)
-- [상품 상세 페이지](https://carly-tailwind.netlify.app/src/pages/product-detail/index.html)
-- [상품 리스트](https://carly-tailwind.netlify.app/src/pages/product-list/index.html)
-- [장바구니](https://carly-tailwind.netlify.app/src/pages/cart/index.html)
+
+
+![Group12](https://github.com/user-attachments/assets/668a6a44-09b3-4011-b700-c8386b853583)
 
 ## 구성원
 - 권태일
@@ -13,6 +10,27 @@
 - 이영범
 - 노종국
 - 김지명
+|사진| 사진 | 사진 | 사진|
+| :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |  :------------------------------------------------------------------------------------------------------------------------------------------------------------------------:
+|                                                                               <p>권태일</p>                                                                                |                                                                               <p>김나은</p>                                                                                |                                                                               <p>김지명</p>                                                                                |                                                                               <p>노종국</p>                                                                                |                                                                               <p>이영범<p>
+
+
+##페이지 구성
+- [메인 페이지](https://carly-tailwind.netlify.app/)
+- [로그인 페이지](https://carly-tailwind.netlify.app/src/pages/login/index.html)
+- [회원가입 페이지](https://carly-tailwind.netlify.app/src/pages/register/index.html)
+- [상품 상세 페이지](https://carly-tailwind.netlify.app/src/pages/product-detail/index.html)
+- [상품 리스트](https://carly-tailwind.netlify.app/src/pages/product-list/index.html)
+- [장바구니](https://carly-tailwind.netlify.app/src/pages/cart/index.html)
+
+
+
+
+
+
+
+
+
 
 
 ## 문제상황
