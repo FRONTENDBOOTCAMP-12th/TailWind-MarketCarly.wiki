@@ -4,7 +4,7 @@
 
 ![Group12](https://github.com/user-attachments/assets/668a6a44-09b3-4011-b700-c8386b853583)
 
-[바로가기](https://carly-tailwind.netlify.app/)
+[NatureKart 바로가기](https://carly-tailwind.netlify.app/)
 
 ## 👤 구성원
 
