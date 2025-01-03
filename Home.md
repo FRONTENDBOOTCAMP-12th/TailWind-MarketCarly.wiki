@@ -8,13 +8,12 @@
 ## 👤 구성원
 
 
-| 역할 | 이름 |
-| :---: | :---: |
-| 조장👑 | 권태일 |
-| 조원 | 김나은 |
-| 조원 | 김지명 |
-| 조원 | 노종국 |
-| 조원 | 이영범 |
+## 👤 구성원
+
+| 역할 | 권태일 | 김나은 | 김지명 | 노종국 | 이영범 |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| GitHub | [링크](https://github.com/workerKwon) | [링크](https://github.com/betteree) | [링크](https://github.com/jimyeong21) | [링크](https://github.com/Littlestar0508) | [링크](https://github.com/lyb9030) |
+
 
 ## 📆 프로젝트 기간
 
